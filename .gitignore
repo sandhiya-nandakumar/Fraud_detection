@@ -1,4 +1,8 @@
-data/
-*.npy
-__pycache__/
 venv/
+__pycache__/
+*.pyc
+
+data/creditcard.csv
+data/creditcard_unlabelled.csv
+
+models/*.joblib
